@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Tekniikkatreenit</title><desc id="desc">Tyylitelty salibandypelaaja harjoittelee pallonhallintaa.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17324d"/><stop offset="1" stop-color="#285573"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/><path d="M0 470L800 360V600H0Z" fill="#eef3f6"/><path d="M0 520L800 410" stroke="#d4dee4" stroke-width="8"/>
+<circle cx="380" cy="145" r="48" fill="#f0b78f"/><path d="M305 220Q380 170 458 225L420 390L300 360Z" fill="#e66a45"/><path d="M330 350L260 510" stroke="#10263a" stroke-width="34" stroke-linecap="round"/><path d="M405 365L475 500" stroke="#10263a" stroke-width="34" stroke-linecap="round"/><path d="M320 250L220 370M435 250L520 330" stroke="#f0b78f" stroke-width="28" stroke-linecap="round"/><path d="M215 365L560 455" stroke="#202f3a" stroke-width="12" stroke-linecap="round"/><path d="M555 450Q640 470 665 520" fill="none" stroke="#202f3a" stroke-width="12"/><circle cx="625" cy="510" r="17" fill="#e66a45"/>
+</svg>

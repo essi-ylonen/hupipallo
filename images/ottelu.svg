@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Ystävyysottelu</title><desc id="desc">Tyylitelty kuva kahdesta salibandypelaajasta ottelussa.</desc>
+<rect width="800" height="600" fill="#17324d"/><path d="M0 400L800 330V600H0Z" fill="#edf3f6"/><path d="M0 490L800 420" stroke="#d1dde3" stroke-width="7"/>
+<g><circle cx="250" cy="145" r="43" fill="#efb58c"/><path d="M190 205Q250 165 315 210L290 370L190 350Z" fill="#e66a45"/><path d="M215 335L160 500M275 350L340 490" stroke="#10263a" stroke-width="30" stroke-linecap="round"/><path d="M205 230L130 330M295 230L390 300" stroke="#efb58c" stroke-width="25" stroke-linecap="round"/></g>
+<g><circle cx="560" cy="125" r="43" fill="#d89e78"/><path d="M495 190Q560 150 625 195L610 355L500 345Z" fill="#6b5ca5"/><path d="M525 340L475 490M590 345L650 475" stroke="#10263a" stroke-width="30" stroke-linecap="round"/><path d="M510 215L420 300M610 215L680 315" stroke="#d89e78" stroke-width="25" stroke-linecap="round"/></g>
+<path d="M380 300L500 445M420 300L320 455" stroke="#20303c" stroke-width="11"/><circle cx="410" cy="447" r="17" fill="#e66a45"/>
+</svg>

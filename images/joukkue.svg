@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Joukkuekuva</title><desc id="desc">Tyylitelty kuuden pelaajan joukkuekuva.</desc>
+<rect width="800" height="600" fill="#edf3f6"/><rect y="420" width="800" height="180" fill="#d9e5e9"/><circle cx="400" cy="120" r="55" fill="#efb58c"/><path d="M315 205Q400 155 485 205V440H315Z" fill="#17324d"/>
+<g fill="#f1bb96"><circle cx="150" cy="230" r="42"/><circle cx="275" cy="205" r="42"/><circle cx="525" cy="205" r="42"/><circle cx="650" cy="230" r="42"/></g>
+<g fill="#e66a45"><path d="M90 300Q150 260 210 300V475H90Z"/><path d="M215 275Q275 235 335 275V475H215Z"/><path d="M465 275Q525 235 585 275V475H465Z"/><path d="M590 300Q650 260 710 300V475H590Z"/></g>
+<g fill="#fff" font-family="system-ui" font-size="54" font-weight="700" text-anchor="middle"><text x="400" y="330">H</text><text x="150" y="390">H</text><text x="275" y="365">H</text><text x="525" y="365">H</text><text x="650" y="390">H</text></g>
+<path d="M70 477H730" stroke="#10263a" stroke-width="12" stroke-linecap="round"/>
+</svg>

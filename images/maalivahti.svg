@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Maalivahdin torjunta</title><desc id="desc">Tyylitelty maalivahti torjuu pallon maalin edessä.</desc>
+<rect width="800" height="600" fill="#eaf1f4"/><path d="M150 120H650V500H150Z" fill="none" stroke="#e66a45" stroke-width="18"/><path d="M150 120L260 200H750M650 120L750 200V560M150 500L260 560H750" fill="none" stroke="#c5d2d9" stroke-width="7"/>
+<circle cx="420" cy="205" r="55" fill="#f0b68f"/><rect x="340" y="260" width="160" height="180" rx="35" fill="#17324d"/><path d="M350 300L235 410M490 300L620 395" stroke="#17324d" stroke-width="55" stroke-linecap="round"/><path d="M375 430L280 525M465 430L555 525" stroke="#10263a" stroke-width="60" stroke-linecap="round"/>
+<circle cx="670" cy="250" r="18" fill="#e66a45"/><path d="M640 250H570M670 220V165" stroke="#e66a45" stroke-width="8" stroke-linecap="round"/>
+</svg>

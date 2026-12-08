@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Joukkue kannustaa</title><desc id="desc">Tyylitelty joukkue nostaa mailat ilmaan kannustaessaan.</desc>
+<rect width="800" height="600" fill="#eef3f6"/><circle cx="160" cy="280" r="43" fill="#f0b78f"/><circle cx="320" cy="250" r="43" fill="#d99f78"/><circle cx="480" cy="250" r="43" fill="#f0b78f"/><circle cx="640" cy="280" r="43" fill="#d99f78"/>
+<g fill="#17324d"><path d="M100 345Q160 305 220 345V540H100Z"/><path d="M260 315Q320 275 380 315V540H260Z"/><path d="M420 315Q480 275 540 315V540H420Z"/><path d="M580 345Q640 305 700 345V540H580Z"/></g>
+<g stroke="#e66a45" stroke-width="12" stroke-linecap="round"><path d="M125 365L55 125L170 85"/><path d="M285 335L245 75L360 45"/><path d="M515 335L555 75L440 45"/><path d="M675 365L745 125L630 85"/></g>
+<g fill="#fff" font-family="system-ui" font-size="48" font-weight="800" text-anchor="middle"><text x="160" y="455">H</text><text x="320" y="425">H</text><text x="480" y="425">H</text><text x="640" y="455">H</text></g>
+<path d="M0 540H800V600H0Z" fill="#d8e4e9"/>
+</svg>

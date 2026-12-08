@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hupipallon yhteystiedot ja yhteydenottolomake.">
+  <title>Hupipallo | Yhteystiedot</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#paa-sisalto">Siirry sisältöön</a>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav" aria-label="Päävalikko">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="brand-mark" aria-hidden="true">●</span> Hupipallo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#paavalikko" aria-controls="paavalikko" aria-expanded="false" aria-label="Avaa tai sulje valikko"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="paavalikko">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Etusivu</a></li>
+          <li class="nav-item"><a class="nav-link" href="tapahtumakalenteri.html">Tapahtumakalenteri</a></li>
+          <li class="nav-item"><a class="nav-link" href="kuvagalleria.html">Kuvagalleria</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="yhteystiedot.html">Yhteystiedot</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="paa-sisalto">
+    <header class="page-header">
+      <div class="container py-5">
+        <p class="eyebrow">Ota yhteyttä</p>
+        <h1 class="display-5 fw-bold">Yhteystiedot</h1>
+        <p class="lead mb-0">Kysy harjoituksista tai ilmoittaudu mukaan joukkueen toimintaan.</p>
+      </div>
+    </header>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="h3 mb-4">Joukkueen yhteyshenkilöt</h2>
+            <div class="contact-card mb-3">
+              <h3 class="h5">Pipsa Pallo</h3>
+              <p class="text-muted mb-2">Joukkueenjohtaja</p>
+              <p class="mb-1"><strong>Puhelin:</strong> <a href="tel:+358401234567">040 123 4567</a></p>
+              <p class="mb-0"><strong>Sähköposti:</strong> <a href="mailto:pipsa@hupipallo.example">pipsa@hupipallo.example</a></p>
+            </div>
+            <div class="contact-card mb-4">
+              <h3 class="h5">Tero Treeni</h3>
+              <p class="text-muted mb-2">Valmentaja</p>
+              <p class="mb-1"><strong>Puhelin:</strong> <a href="tel:+358409876543">040 987 6543</a></p>
+              <p class="mb-0"><strong>Sähköposti:</strong> <a href="mailto:tero@hupipallo.example">tero@hupipallo.example</a></p>
+            </div>
+            <div class="venue-box">
+              <h2 class="h5">Harjoituspaikka</h2>
+              <address class="mb-0">Hupilan liikuntahalli<br>Pelikuja 10<br>13100 Hupila</address>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="form-panel">
+              <h2 class="h3">Lähetä viesti</h2>
+              <p class="text-muted">Tämä on staattisen sivuston demolomake, joten tietoja ei lähetetä palvelimelle.</p>
+              <form action="#" method="get">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="nimi">Nimi</label>
+                    <input class="form-control" type="text" id="nimi" name="nimi" autocomplete="name" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="sahkoposti">Sähköposti</label>
+                    <input class="form-control" type="email" id="sahkoposti" name="sahkoposti" autocomplete="email" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="aihe">Aihe</label>
+                    <select class="form-select" id="aihe" name="aihe">
+                      <option value="treenit">Haluan kokeilla treenejä</option>
+                      <option value="ottelu">Ystävyysottelu</option>
+                      <option value="muu">Muu asia</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="viesti">Viesti</label>
+                    <textarea class="form-control" id="viesti" name="viesti" rows="5" required></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-accent" type="submit">Lähetä demolomake</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container py-4 d-md-flex justify-content-between align-items-center gap-3"><p class="mb-0">&copy; 2026 Hupipallo</p><p class="mb-0">Kuvitteellinen joukkue – GitHub Pages -demo</p></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>

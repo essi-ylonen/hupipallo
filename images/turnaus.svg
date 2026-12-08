@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">Turnauspäivä</title><desc id="desc">Tyylitelty turnauskyltti, pelipallo ja palkintopokaali.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#285573"/><stop offset="1" stop-color="#17324d"/></linearGradient></defs><rect width="800" height="600" fill="url(#bg)"/>
+<path d="M130 100H670V310H130Z" fill="#fff" rx="18"/><text x="400" y="190" font-family="system-ui" font-size="52" font-weight="800" text-anchor="middle" fill="#17324d">HUPICUP</text><text x="400" y="250" font-family="system-ui" font-size="30" text-anchor="middle" fill="#60717d">YSTÄVYYSTURNAUS</text>
+<path d="M325 350H475V430Q475 510 400 530Q325 510 325 430Z" fill="#e66a45"/><path d="M325 375H270Q270 450 340 460M475 375H530Q530 450 460 460" fill="none" stroke="#e66a45" stroke-width="25"/><path d="M400 525V555M340 565H460" stroke="#f0b78f" stroke-width="18" stroke-linecap="round"/><circle cx="170" cy="465" r="48" fill="#f6f7f8"/><circle cx="170" cy="465" r="13" fill="#e66a45"/>
+</svg>
